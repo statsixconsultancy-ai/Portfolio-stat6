@@ -371,9 +371,6 @@ h3,
   width: max-content;
   animation: marquee 40s linear infinite;
 }
-.marquee:hover .marquee-track {
-  animation-play-state: paused;
-}
 
 /* Floating hero chips */
 @keyframes floaty {
@@ -706,5 +703,35 @@ input[type="range"]::-moz-range-thumb {
   .v-seg {
     transform: none;
     opacity: 1;
+  }
+}
+
+/* Hero showcase: slow "scroll" pan through each site, and the timeline fill */
+@keyframes hero-pan {
+  from {
+    transform: scale(1.12) translateY(0);
+  }
+  to {
+    transform: scale(1.12) translateY(-8.5%);
+  }
+}
+.hero-pan {
+  transform-origin: top center;
+  animation: hero-pan 5.6s cubic-bezier(0.45, 0, 0.35, 1) both;
+}
+@keyframes hero-seg {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+.hero-seg {
+  animation: hero-seg 5.2s linear both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-pan {
+    animation: none;
   }
 }

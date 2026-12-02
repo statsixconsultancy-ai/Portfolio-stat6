@@ -5,12 +5,14 @@ export function BrowserFrame({
   alt,
   host,
   priority = false,
+  video,
   sizes = "(min-width:1024px) 60vw, 100vw",
 }: {
   src: string;
   alt: string;
   host: string;
   priority?: boolean;
+  video?: string;
   sizes?: string;
 }) {
   return (
@@ -22,7 +24,11 @@ export function BrowserFrame({
         <span className="frame-url">{host}</span>
       </div>
       <div className="zoom-img relative aspect-[1440/900] overflow-hidden bg-graphite">
-        <Image src={src} alt={alt} fill sizes={sizes} priority={priority} className="object-cover object-top" />
+        {video ? (
+          <video className="absolute inset-0 h-full w-full object-cover object-top" src={video} poster={src} autoPlay loop muted playsInline preload="metadata" aria-label={alt} />
+        ) : (
+          <Image src={src} alt={alt} fill sizes={sizes} priority={priority} className="object-cover object-top" />
+        )}
       </div>
     </div>
   );

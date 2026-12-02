@@ -15,6 +15,8 @@ export type Project = {
   /** Add client-approved, verified outcomes here. Leave empty until data exists. */
   verifiedResults: { label: string; value: string; source: string }[];
   desktop: string;
+  /** Scroll-through video of the live site, if recorded. */
+  video?: string;
   mobile: string;
   alt: string;
   services: string[];
@@ -43,6 +45,7 @@ export const projects: Project[] = [
     verifiedTech: ["Hosted on Vercel"],
     verifiedResults: [],
     desktop: "/work/x6-desktop.png",
+    video: "/work/video/x6.mp4",
     mobile: "/work/x6-mobile.png",
     alt: "Desktop view of the X6 cryptocurrency ecosystem website",
     services: ["web-application-development", "website-development"],
@@ -95,6 +98,7 @@ export const projects: Project[] = [
     verifiedTech: ["Hosted on Vercel"],
     verifiedResults: [],
     desktop: "/work/northbeam-desktop.png",
+    video: "/work/video/northbeam.mp4",
     mobile: "/work/northbeam-mobile.png",
     alt: "Desktop view of the Northbeam Infra engineering website",
     services: ["website-development", "web-application-development"],
@@ -121,6 +125,7 @@ export const projects: Project[] = [
     verifiedTech: [],
     verifiedResults: [],
     desktop: "/work/stat6-gulf-desktop.png",
+    video: "/work/video/stat6-gulf.mp4",
     mobile: "/work/stat6-gulf-mobile.png",
     alt: "Desktop view of the STAT6 Gulf agency website",
     services: ["website-development", "seo", "geo", "ai-marketing"],
@@ -147,6 +152,7 @@ export const projects: Project[] = [
     verifiedTech: [],
     verifiedResults: [],
     desktop: "/work/keshav-desktop.png",
+    video: "/work/video/keshav.mp4",
     mobile: "/work/keshav-mobile.png",
     alt: "Desktop view of the Keshav Home Interiors website",
     services: ["website-development", "meta-ads", "google-ads"],
@@ -173,6 +179,7 @@ export const projects: Project[] = [
     verifiedTech: ["Hosted on Vercel"],
     verifiedResults: [],
     desktop: "/work/arcvale-desktop.png",
+    video: "/work/video/arcvale.mp4",
     mobile: "/work/arcvale-mobile.png",
     alt: "Desktop view of the Arcvale Door Systems steel door manufacturer website",
     services: ["website-development", "seo", "google-ads"],
@@ -199,6 +206,7 @@ export const projects: Project[] = [
     verifiedTech: [],
     verifiedResults: [],
     desktop: "/work/steven-desktop.png",
+    video: "/work/video/steven.mp4",
     mobile: "/work/steven-mobile.png",
     alt: "Desktop view of the Steven Bennett personal website",
     services: ["personal-branding", "website-development"],

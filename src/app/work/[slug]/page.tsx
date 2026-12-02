@@ -77,7 +77,7 @@ export default async function ProjectPage({ params }: Props) {
             {/* RIGHT: visual experience */}
             <div className="space-y-12 lg:col-span-7">
               <Reveal image>
-                <BrowserFrame src={p.desktop} alt={p.alt} host={p.host} priority sizes="(min-width:1024px) 58vw, 100vw" />
+                <BrowserFrame src={p.desktop} video={p.video} alt={p.alt} host={p.host} priority sizes="(min-width:1024px) 58vw, 100vw" />
               </Reveal>
               <div className="grid items-start gap-8 sm:grid-cols-12">
                 <Reveal className="mx-auto w-full max-w-[210px] sm:col-span-4 sm:max-w-none">

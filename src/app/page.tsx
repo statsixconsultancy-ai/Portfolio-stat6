@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ButtonLink } from "@/components/Button";
 import { Reveal } from "@/components/Reveal";
-import { BrowserFrame, PhoneFrame } from "@/components/BrowserFrame";
+import { HeroShowcase } from "@/components/HeroShowcase";
 import { ProjectRow } from "@/components/ProjectRow";
 import { Journey } from "@/components/Journey";
 import { FinalCta } from "@/components/FinalCta";
@@ -9,7 +9,7 @@ import { Marquee } from "@/components/Marquee";
 import { RoiChart, FunnelBars } from "@/components/Charts";
 import { exampleScenario } from "@/lib/roi";
 import { pillars, getService } from "@/lib/services";
-import { projects, getProject } from "@/lib/projects";
+import { projects } from "@/lib/projects";
 import { buildMetadata } from "@/lib/site";
 
 export const metadata = buildMetadata({
@@ -40,7 +40,6 @@ const why: [string, string][] = [
 ];
 
 export default function Home() {
-  const hero = getProject("x6")!;
   return (
     <>
       {/* 1. HERO */}
@@ -74,22 +73,7 @@ export default function Home() {
           </div>
         </div>
         <div className="wrap relative mt-20 md:mt-28">
-          <Reveal image>
-            <div className="relative mx-auto max-w-6xl">
-              <BrowserFrame src={hero.desktop} alt={hero.alt} host={hero.host} priority sizes="(min-width:1280px) 1150px, 96vw" />
-              <div className="absolute -bottom-10 right-3 hidden w-[17%] min-w-[120px] sm:block md:-right-6">
-                <PhoneFrame src={hero.mobile} alt="Mobile view of the X6 website" sizes="200px" />
-              </div>
-              {/* Floating labels: descriptive only, no invented numbers */}
-              <div className="floaty absolute -left-3 top-[22%] hidden items-center gap-2 rounded-full border border-line bg-white px-4 py-2 text-xs font-semibold shadow-lg md:flex lg:-left-8" aria-hidden="true">
-                <span className="h-2 w-2 rounded-full bg-ember" /> Search-ready structure
-              </div>
-              <div className="floaty absolute -left-2 bottom-[18%] hidden items-center gap-2 rounded-full border border-line bg-white px-4 py-2 text-xs font-semibold shadow-lg md:flex lg:-left-6" style={{ ["--d" as string]: "-2s" }} aria-hidden="true">
-                <span className="h-2 w-2 rounded-full bg-lime" /> Clear path to inquiry
-              </div>
-            </div>
-          </Reveal>
-          <p className="eyebrow mt-14 text-center text-stone">Real project: {hero.name}. Live at {hero.host}</p>
+          <HeroShowcase />
         </div>
       </section>
 
