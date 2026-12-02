@@ -72,6 +72,7 @@ export const projects: Project[] = [
     verifiedTech: [],
     verifiedResults: [],
     desktop: "/work/indie-desktop.png",
+    video: "/work/video/indie.mp4",
     mobile: "/work/indie-mobile.png",
     alt: "Desktop view of the indie AI animation studio website with a 3D environment",
     services: ["web-application-development", "website-development"],

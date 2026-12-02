@@ -2,11 +2,14 @@
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { projects } from "@/lib/projects";
+import { projects as allProjects } from "@/lib/projects";
+
+// Showcase order: indie (3D, no scroll video) goes last.
+const projects = [...allProjects.filter((x) => x.slug !== "indie"), ...allProjects.filter((x) => x.slug === "indie")];
 
 const VIDEO_MS = 10200;
 const IMAGE_MS = 5600;
-const dur = (k: number) => (projects[k].video ? VIDEO_MS : IMAGE_MS);
+const dur = (k: number) => (projects[k].slug === "indie" ? 15200 : projects[k].video ? VIDEO_MS : IMAGE_MS);
 
 /** Auto-playing tour of the live projects: real scroll-through videos of each site, with a synced phone view. */
 export function HeroShowcase() {
@@ -56,6 +59,7 @@ export function HeroShowcase() {
     if (stage.current) stage.current.style.transform = "";
   };
 
+  const step = (dir: 1 | -1) => setI((n) => (n + dir + projects.length) % projects.length);
   const p = projects[i];
   return (
     <div
@@ -116,6 +120,27 @@ export function HeroShowcase() {
             </div>
           </div>
         </div>
+
+        <button
+          type="button"
+          onClick={() => step(-1)}
+          aria-label="Previous project"
+          className="absolute left-2 top-[46%] z-10 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-black/10 bg-white text-black shadow-lg backdrop-blur transition hover:scale-110 hover:bg-white sm:left-3 sm:h-10 sm:w-10"
+        >
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M10 3L5 8l5 5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        </button>
+        <button
+          type="button"
+          onClick={() => step(1)}
+          aria-label="Next project"
+          className="absolute right-2 top-[46%] z-10 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-black/10 bg-white text-black shadow-lg backdrop-blur transition hover:scale-110 hover:bg-white sm:right-3 sm:h-10 sm:w-10"
+        >
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M6 3l5 5-5 5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        </button>
 
         <div className="floaty absolute -bottom-8 right-3 hidden w-[17%] min-w-[118px] sm:block md:right-6" aria-hidden="true">
           <div className="phone">
