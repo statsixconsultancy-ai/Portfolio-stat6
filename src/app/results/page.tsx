@@ -80,7 +80,7 @@ export default function ResultsPage() {
               How we make a business stand out.
             </h2>
             <p className="lead mt-6 text-ink/70">
-              Five live projects, and the thinking behind how each one earns attention, builds trust and points visitors to the next step.
+              Projects from our portfolio, and the thinking behind how each one earns attention, builds trust and points visitors to the next step.
             </p>
           </Reveal>
           <StoryList />

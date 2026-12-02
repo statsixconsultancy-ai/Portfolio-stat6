@@ -8,7 +8,7 @@ import { buildMetadata, SITE_URL } from "@/lib/site";
 export const metadata = buildMetadata({
   title: "Our Work | Website and Web Application Portfolio",
   description:
-    "Seven live STAT6 projects across crypto, AI animation, engineering, agency, interior design, manufacturing and personal branding. View each case study.",
+    "STAT6 portfolio across crypto, AI animation, engineering, agency, interior design, manufacturing and personal branding. View each case study.",
   path: "/work",
 });
 
@@ -17,8 +17,8 @@ export default function WorkPage() {
     <>
       <PageHero
         eyebrow="Our work"
-        title="Real projects. Real websites. Live today."
-        intro="Seven digital experiences we have designed and built. Every preview comes from the live site. Open a case study to see the objective, what we delivered and the full interface."
+        title="Selected work across industries."
+        intro="A selection of the digital experiences we have designed and built. Every preview comes from the live site. Open a case study to see the objective, what we delivered and the full interface."
         crumbs={[{ name: "Our Work", href: "/work" }]}
       />
       <section className="section-bone py-24 md:py-36" aria-label="Project portfolio">

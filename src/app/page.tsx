@@ -163,7 +163,7 @@ export default function Home() {
             <div>
               <p className="eyebrow text-ember">Selected work</p>
               <h2 id="work-h" className="display-lg mt-5">
-                Seven projects. All live.
+                Work we are proud of.
               </h2>
             </div>
             <ButtonLink href="/work" variant="ghost-light">

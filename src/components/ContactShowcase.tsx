@@ -9,7 +9,7 @@ export function ContactShowcase() {
   const list = picks.map((s) => projects.find((p) => p.slug === s)!);
   return (
     <div className="mt-14">
-      <p className="eyebrow text-stone">Recent work, live today</p>
+      <p className="eyebrow text-stone">Selected recent work</p>
       <ul className="mt-5 space-y-8">
         {list.map((p) => (
           <li key={p.slug}>
