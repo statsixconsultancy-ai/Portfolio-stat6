@@ -1,7 +1,7 @@
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { WhatsAppCta } from "@/components/WhatsAppCta";
 import { ContactShowcase } from "@/components/ContactShowcase";
-import { CONTACT_EMAIL, WHATSAPP_DISPLAY, whatsappLink, buildMetadata } from "@/lib/site";
+import { CONTACT_EMAIL, whatsappLink, buildMetadata } from "@/lib/site";
 
 export const metadata = buildMetadata({
   title: "Contact | Start a Project with STAT6",
@@ -26,7 +26,7 @@ export default function ContactPage() {
               <li>
                 <span className="eyebrow block text-stone">WhatsApp</span>
                 <a href={whatsappLink("Hi STAT6, I would like to discuss a project.")} target="_blank" rel="noopener noreferrer" className="ulink hover:text-ember">
-                  {WHATSAPP_DISPLAY}
+                  Send us a message
                 </a>
               </li>
               <li>

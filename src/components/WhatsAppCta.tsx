@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import { WHATSAPP_DISPLAY, whatsappLink } from "@/lib/site";
+import { whatsappLink } from "@/lib/site";
 
 const base = "Hi STAT6, I would like to discuss a project.";
 
@@ -32,7 +32,7 @@ export function WhatsAppCta() {
       <p className="mt-6 text-sm text-paper/60">
         Or message {" "}
         <a href={whatsappLink(msg)} target="_blank" rel="noopener noreferrer" className="ulink font-semibold text-paper hover:text-ember">
-          {WHATSAPP_DISPLAY}
+          directly on WhatsApp
         </a>
         . By messaging us you agree to our{" "}
         <a href="/privacy" className="underline">

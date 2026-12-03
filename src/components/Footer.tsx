@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Logo } from "./Logo";
-import { CONTACT_EMAIL, PARENT_URL, WHATSAPP_DISPLAY, whatsappLink, socialLinks } from "@/lib/site";
+import { CONTACT_EMAIL, PARENT_URL, whatsappLink, socialLinks } from "@/lib/site";
 
 const serviceLinks = [
   ["Website Development", "/services/website-development"],
@@ -35,7 +35,7 @@ export function Footer() {
           </p>
           <p className="mt-2 text-sm text-paper/70">
             <a className="ulink hover:text-ember" href={whatsappLink("Hi STAT6, I would like to discuss a project.")} target="_blank" rel="noopener noreferrer">
-              WhatsApp: {WHATSAPP_DISPLAY}
+              Chat with us on WhatsApp
             </a>
           </p>
           <p className="mt-2 text-sm text-paper/70">
@@ -102,6 +102,12 @@ export function Footer() {
       </div>
       <div className="wrap border-t border-line py-6 pb-24 text-xs text-stone sm:pb-6">
         <p>&copy; {new Date().getFullYear()} STAT6. All rights reserved.</p>
+        <p className="mt-2">
+          Designed and built by{" "}
+          <a href="https://www.linkedin.com/in/aarupadaiyarkj/" target="_blank" rel="noopener noreferrer author" className="underline underline-offset-4 transition-colors hover:text-ember">
+            Aarupadaiyar
+          </a>
+        </p>
       </div>
     </footer>
   );
