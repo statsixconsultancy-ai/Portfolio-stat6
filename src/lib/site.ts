@@ -63,5 +63,5 @@ export function buildMetadata(opts: { title: string; description: string; path: 
 }
 
 /** WhatsApp contact (international format, digits only). */
-export const WHATSAPP_NUMBER = "917305015593";
+export const WHATSAPP_NUMBER = "919500512205";
 export const whatsappLink = (message: string) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
